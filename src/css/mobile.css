@@ -1,0 +1,144 @@
+/* Phones and small tablets. Imported last in App.js. */
+@media (max-width: 900px) {
+  /* nav: fixed height, with the share button inside the bar */
+  .nav-block,
+  .nav-block * {
+    min-height: 3.5rem;
+  }
+  .nav-block {
+    gap: 0.75rem;
+    padding-left: 4vw;
+  }
+  .sub-img {
+    margin: 0;
+  }
+  .sub-img img {
+    min-height: 0;
+    height: 2rem;
+  }
+  .sub-header,
+  .sub-header a {
+    font-size: 1rem;
+  }
+  .nav-container > div:last-child {
+    top: 0 !important;
+    right: 4vw !important;
+  }
+  .logo-container {
+    top: 0;
+    gap: 0;
+  }
+  .fixed-logo,
+  .fixed-logo-1 {
+    height: 2.5rem;
+  }
+  .fixed-logo img,
+  .fixed-logo-1 img {
+    box-sizing: border-box;
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  /* use the width of the screen instead of half of it */
+  .about-container,
+  .skill-container,
+  .exp-container,
+  .contact-header,
+  .contact-set {
+    box-sizing: border-box;
+    width: 90%;
+  }
+  .about-header,
+  .skill-header,
+  .exp-header,
+  .contact-header {
+    font-size: 14vw;
+    padding: 0.25em 0;
+  }
+
+  /* home */
+  .home-container {
+    min-height: 70vh;
+    font-size: 12vw;
+  }
+  .floating-img img {
+    width: 10rem;
+    height: 10rem;
+  }
+
+  /* about: photo above the text */
+  .about-body {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .profile-pic,
+  .about-bio {
+    width: 100%;
+  }
+  .about-bio,
+  .about-content {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .fun-header,
+  .fun-sub,
+  .skill-sub {
+    font-size: 1.5rem;
+  }
+  .flags {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .lang,
+  .skill-item {
+    font-size: 1.25rem;
+  }
+  .lang {
+    margin-bottom: 0.4rem;
+  }
+  .skill-collection {
+    gap: 0.5rem;
+  }
+
+  /* experience */
+  .exp-desc {
+    font-size: 1.375rem;
+    padding: 0.5rem;
+  }
+  .exp-desc span {
+    font-size: 1.125rem;
+    font-family: "Custom-light";
+  }
+  .item-click {
+    width: 7rem;
+    height: 2.75rem;
+    margin-top: 0.5rem;
+    font-size: 1rem !important;
+  }
+  .collapsible-exp,
+  .collapsible-collapse {
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+  /* tall enough for the longest job description */
+  .collapsible-exp {
+    max-height: 2500px;
+    padding: 0.75rem;
+  }
+
+  .contact-set {
+    font-size: 1.375rem;
+  }
+}
+
+/* very small phones: keep the last link clear of the share button */
+@media (max-width: 360px) {
+  .nav-block {
+    gap: 0.5rem;
+  }
+  .sub-header,
+  .sub-header a {
+    font-size: 0.875rem;
+  }
+}
