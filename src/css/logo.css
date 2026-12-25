@@ -35,3 +35,8 @@
   transform: scale(1.025);
   transition: 0.125s ease;
 }
+
+/* the faded-out icons must not catch taps meant for the page underneath */
+.logo-closed {
+  pointer-events: none;
+}

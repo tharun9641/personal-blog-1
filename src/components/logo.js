@@ -34,7 +34,7 @@ const Logo = () => {
             transition={{ duration: 0.5 }}></motion.img>
         </div>
         <motion.div
-          className="fixed-logo-1"
+          className={getImage ? "fixed-logo-1" : "fixed-logo-1 logo-closed"}
           animate={
             getImage ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, x: 0, y: -20 }
           }
@@ -48,7 +48,7 @@ const Logo = () => {
         </motion.div>
 
         <motion.div
-          className="fixed-logo-1"
+          className={getImage ? "fixed-logo-1" : "fixed-logo-1 logo-closed"}
           animate={
             getImage ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, x: 0, y: -20 }
           }
@@ -61,7 +61,7 @@ const Logo = () => {
           </a>
         </motion.div>
         <motion.div
-          className="fixed-logo-1"
+          className={getImage ? "fixed-logo-1" : "fixed-logo-1 logo-closed"}
           animate={
             getImage ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, x: 0, y: -20 }
           }

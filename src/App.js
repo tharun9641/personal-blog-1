@@ -5,6 +5,7 @@ import About from "./components/about";
 import Skill from "./components/skills";
 import Experience from "./components/experience";
 import Contact from "./components/contact";
+import "./css/mobile.css"; // keep last so it overrides the component styles
 import { motion } from "framer-motion";
 // import Project from "./components/project";
 //import { useEffect, useState } from "react";
